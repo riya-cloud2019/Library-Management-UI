@@ -1,0 +1,33 @@
+.book-card {
+  width: 230px;
+  background: white;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+.author {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+.status {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.status.available {
+  color: #16a34a;
+}
+
+.status.issued {
+  color: #dc2626;
+}
